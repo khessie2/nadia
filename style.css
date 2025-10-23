@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 30px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  background: #5bc0be;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #3aafa9;
+}
+
+#score {
+  font-size: 24px;
+  margin: 20px;
+}
+
+#result {
+  font-size: 28px;
+  margin: 20px;
+}
+
+.choices {
+  margin: 20px;
+}
+
+@media (max-width: 600px) {
+  body { margin-top: 20px; }
+  button { width: 80%; font-size: 22px; }
+}
